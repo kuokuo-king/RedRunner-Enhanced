@@ -1,0 +1,17 @@
+TEST ground True
+TEST move True
+TEST jump True
+TEST double True
+TEST limit True
+TEST dash True
+TEST hud True
+TEST pause True
+TEST recover True
+TEST ready True
+TEST landing True
+TEST reuse True
+TEST cycle0 True
+TEST cycle1 True
+TEST cycle2 True
+TEST dead True
+TEST reset True

@@ -1,0 +1,12 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RedRunner Enhanced · Unity 客户端作品</title>
+<style>*{box-sizing:border-box}body{margin:auto;max-width:1100px;background:#101522;color:#f6f4ed;font:17px/1.75 system-ui;padding:5vw}header,footer{display:flex;justify-content:space-between;flex-wrap:wrap;border-bottom:1px solid #384458;padding:16px 0}b,a,small{color:#65ebdf}h1{font:900 clamp(40px,8vw,94px)/1 system-ui;letter-spacing:-.055em;margin:.55em 0 .2em}em{color:#ff665b}p,footer{color:#bbc6d5}img{width:100%;border-radius:14px;margin-top:26px}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:25px;margin:32px 0}article{border-top:3px solid #ff665b;padding-top:16px}.cta{display:inline-block;background:#65ebdf;color:#101522;text-decoration:none;font-weight:bold;padding:12px 20px;border-radius:6px;margin:8px 16px 0 0}h2{margin:12px 0}small{letter-spacing:.08em}</style>
+<header><b>RR / 02　客户端开发练习</b><small>UNITY 6　 /　 C#　 /　 2D</small></header>
+<h1>RedRunner <em>Enhanced</em></h1><p>在平台边缘多留 0.1 秒起跳机会，在空中用一次冲刺改变落点。</p>
+<a class="cta" href="https://github.com/kuokuo-king/RedRunner-Enhanced/releases/download/v1.0.0/RedRunnerEnhanced_Windows.zip" download>↓ 下载 Windows x64</a>解压后运行 RedRunnerEnhanced.exe
+<img src="dash.png" alt="Windows 实机画面，角色在空中向右冲刺，身后有两组残影，底部显示冷却"><small>WINDOWS　/　实机截图　·　方向键移动　 SPACE 跳跃　 E 冲刺</small>
+<section><article><b>01　/　0.2 秒</b><h2>空中冲刺</h2>沿朝向切换刚体速度，短暂关闭重力。底部技能条显示三秒冷却。</article><article><b>02　/　9 × 7</b><h2>多部件残影</h2>记录九个精灵的世界姿态，七组快照循环使用。每组在 0.24 秒内淡出。</article><article><b>03　/　120 毫秒</b><h2>落地前输入</h2>允许提前按下跳跃。离开平台后，短暂保留第一跳，再消耗空中跳数。</article></section>
+<h2>17 项自动检查通过</h2><p>Windows 构建及解压副本均通过，包括空冲、暂停、死亡和重开。方法级测试没有覆盖全部键盘操作、薄墙碰撞或长期性能。WebGL 已构建，浏览器运行待验证。</p>
+<a href="../Docs/04_功能测试报告.md">验收报告</a>　<a href="../Docs/11_游戏演示视频脚本.md">演示分镜 · 视频待录制</a>
+<h2>开发分工</h2><p>华东师范大学 · 软件工程。本人提出增强需求、参数与验收标准，AI 辅助完成 C# 实现、编辑器自动化及测试。原作提供角色、美术、地形和基础玩法，本地基线已有翻滚。</p>
+<footer><a href="https://github.com/BayatGames/RedRunner">原作 Red Runner</a><a href="../LICENSE">© 2017 Bayat Games · MIT</a></footer></html>
+
